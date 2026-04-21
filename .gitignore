@@ -1,0 +1,21 @@
+# Environments (Keeps massive virtual environment folders out of GitHub)
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python (Ignores compiled Python files that are generated automatically)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OS generated files (Ignores hidden system files created by Mac/Windows)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

@@ -1,0 +1,15 @@
+[theme]
+# The primary accent color for interactive elements (like the chat input border)
+primaryColor = "#6366F1"
+
+# Background color for the main content area
+backgroundColor = "#FFFFFF"
+
+# Background color used for the sidebar and input areas
+secondaryBackgroundColor = "#F8FAFC"
+
+# Text color
+textColor = "#0F172A"
+
+# Font family ('sans serif', 'serif', or 'monospace')
+font = "sans serif"
